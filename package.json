@@ -1,0 +1,21 @@
+{
+  "name": "hatsune-miku-bot",
+  "version": "1.0.0",
+  "description": "Hatsune Miku · WhatsApp Multi-Device Bot — Powered by AJ",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "qr": "node index.js --qr",
+    "code": "node index.js --code",
+    "optimized": "node --expose-gc --max-old-space-size=512 index.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
